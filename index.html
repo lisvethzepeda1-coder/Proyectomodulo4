@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heladería Sencilla - Módulo 3</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/open-iconic/1.1.1/font/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+        <a class="navbar-brand" href="#">El Polo</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navPrincipal">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navPrincipal">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item active"><a class="nav-link" href="#">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sabores">Sabores</a></li>
+                <li class="nav-item"><a class="nav-link" href="#precios">Precios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Honduras</a></li>
+                <li class="breadcrumb-item"><a href="#">Tegucigalpa</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Inicio</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="container mb-4">
+        <div id="carouselPromociones" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1501443715940-a1068a400030?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Promo 1" style="max-height: 350px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark-transparent p-2 rounded">
+                        <h3>Helados El Polo</h3>
+                        <p>Los helados más frescos y deliciosos de la ciudad.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Promo 2" style="max-height: 350px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark-transparent p-2 rounded">
+                        <h3>2x1 los Miércoles</h3>
+                        <p>Aprovecha nuestra promoción en conos dobles tradicionales.</p>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselPromociones" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Anterior</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselPromociones" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Siguiente</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-4">
+                <h3>Tradicionales</h3>
+                <p>Sabores clásicos de la casa elaborados con recetas tradicionales que te encantarán.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>Frutales</h3>
+                <p>Hechos con frutas naturales seleccionadas, ideales para refrescarte de forma ligera.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>Especiales</h3>
+                <p>Combinaciones únicas con chocolates premium, galletas crujientes y salsas de la casa.</p>
+            </div>
+        </div>
+
+        <hr class="my-5" id="sabores">
+
+        <div class="text-center mb-4">
+            <h2 class="mb-3">Nuestros Sabores</h2>
+            <button type="button" class="btn btn-warning font-weight-bold" data-toggle="modal" data-target="#modalRegistro">
+                <span class="oi oi-pencil"></span> ¡Regístrate para Descuentos!
+            </button>
+        </div>
+
+        <div class="row d-flex flex-wrap">
+            
+            <div class="col-12 col-sm-6 col-md-4 mb-3 d-flex">
+                <div class="card helado-tarjeta w-100 text-center">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Chocolate" style="height: 180px; object-fit: cover;">
+                    <div class="card-body">
+                        <h4 class="card-title" data-toggle="tooltip" data-placement="top" title="¡El más vendido!">Chocolate</h4>
+                        <p class="card-text">Cremoso helado de chocolate oscuro.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0">
+                        <button class="btn btn-danger btn-block">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 mb-3 d-flex">
+                <div class="card helado-tarjeta w-100 text-center">
+                    <img src="https://images.unsplash.com/photo-1570145820259-b5b80c5c8bd6?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Vainilla" style="height: 180px; object-fit: cover;">
+                    <div class="card-body">
+                        <h4 class="card-title" data-toggle="tooltip" data-placement="top" title="Receta clásica desde 2026">Vainilla</h4>
+                        <p class="card-text">Clásico helado con extracto natural.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0">
+                        <button class="btn btn-danger btn-block">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 mb-3 d-flex">
+                <div class="card helado-tarjeta w-100 text-center">
+                    <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Fresa" style="height: 180px; object-fit: cover;">
+                    <div class="card-body">
+                        <h4 class="card-title" data-toggle="tooltip" data-placement="top" title="Hecho con fresas de temporada">Fresa</h4>
+                        <p class="card-text">Refrescante helado con trozos de fresa.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0">
+                        <button class="btn btn-danger btn-block">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="my-5" id="precios">
+
+        <h2 class="text-center mb-4">Lista de Precios y Tamaños</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered text-center">
+                <thead class="thead-dark">
+                    <tr>
+                        <th>Tamaño</th>
+                        <th>Precio</th>
+                        <th>Disponibilidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Simple <span class="oi oi-star text-warning"></span></td>
+                        <td>L. 35.00</td>
+                        <td><span class="oi oi-check text-success"></span> Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>Doble <span class="oi oi-star text-warning"></span><span class="oi oi-star text-warning"></span></td>
+                        <td>L. 60.00</td>
+                        <td><span class="oi oi-check text-success"></span> Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>Copa Gigante <span class="oi oi-heart text-danger"></span></td>
+                        <td>L. 120.00</td>
+                        <td><span class="oi oi-x text-danger"></span> Agotado hoy</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="my-4">
+            <button class="btn btn-primary" type="button" data-toggle="collapse" data-target="#infoAdicional">
+                Ver avisos sobre alérgenos
+            </button>
+            <div class="collapse mt-3" id="infoAdicional">
+                <div class="card card-body">
+                    Nuestros productos pueden contener trazas de maní, leche, gluten y soya. Consulte con nuestro personal antes de ordenar si tiene restricciones alimentarias.
+                </div>
+            </div>
+        </div>
+
+        <div id="accordionPrecios" class="my-4">
+            <div class="card">
+                <div class="card-header" id="headingOne">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Opciones de pago con Tarjeta de Crédito
+                        </button>
+                    </h5>
+                </div>
+                <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionPrecios">
+                    <div class="card-body">
+                        Aceptamos todas las tarjetas Visa, Mastercard y American Express de bancos locales sin recargos adicionales.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-5">
+            <h3 class="mb-3">Información de Compra</h3>
+            <ul class="nav nav-tabs" id="pestañasCompra" role="tablist">
+                <li class="nav-item">
+                    <a class="nav-link active" id="envio-tab" data-toggle="tab" href="#envio" role="tab" aria-controls="envio" aria-selected="true">Zonas de Envío</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="retiro-tab" data-toggle="tab" href="#retiro" role="tab" aria-controls="retiro" aria-selected="false">Retiro en Tienda</a>
+                </li>
+            </ul>
+            <div class="tab-content border-left border-right border-bottom p-3" id="contenidoPestañas">
+                <div class="tab-content border-left border-right border-bottom p-3" id="contenidoPestañas">
+                <div class="tab-pane fade show active" id="envio" role="tabpanel" aria-labelledby="envio-tab">
+                    Hacemos entregas a domicilio en todo el casco urbano de Tegucigalpa y Comayagüela a través de servicios de entrega locales.
+                </div>
+                <div class="tab-pane fade" id="retiro" role="tabpanel" aria-labelledby="retiro-tab">
+                    Puedes hacer tu pedido en línea y pasar a recogerlo directamente en nuestra sucursal del Barrio El Centro en un tiempo estimado de 15 minutos.
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5" id="contacto">
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <h2 class="text-center mb-4">Suscríbete y Envía Comentarios</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="campoEmail">Correo Electrónico</label>
+                        <input type="email" class="form-control" id="campoEmail" placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="campoSeleccion">¿Cómo nos conociste?</label>
+                        <select class="form-control" id="campoSeleccion">
+                            <option>Redes Sociales</option>
+                            <option>Un amigo</option>
+                            <option>Pasé por el local</option>
+                        </select>
+                    </div>
+                    <div class="form-group form-check">
+                        <input type="checkbox" class="form-check-input" id="campoCheck">
+                        <label class="form-check-label" for="campoCheck">Deseo recibir ofertas mensuales</label>
+                    </div>
+                    <div class="form-group">
+                        <label>Tipo de mensaje</label><br>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="tipoMensaje" id="radio1" value="sugerencia" checked>
+                            <label class="form-check-label" for="radio1">Sugerencia</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="tipoMensaje" id="radio2" value="queja">
+                            <label class="form-check-label" for="radio2">Queja</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="campoComentario">Tu Mensaje</label>
+                        <textarea class="form-control" id="campoComentario" rows="4" placeholder="Escribe tu comentario aquí..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-danger btn-block">Enviar Datos</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalRegistro" tabindex="-1" role="dialog" aria-labelledby="tituloModal" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tituloModal">Formulario de Registro</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="nombreModal">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombreModal" placeholder="Ingresa tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="emailModal">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="emailModal" placeholder="nombre@correo.com">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-danger">Guardar Datos</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-left">
+                    <address>
+                        <strong>Helados El Polo S.A.</strong><br>
+                        Barrio El Centro, Calle 4<br>
+                        Tegucigalpa, Honduras
+                    </address>
+                </div>
+                <div class="col-md-4 text-center d-flex align-items-center justify-content-center">
+                    <p class="mb-0">&copy; 2026 Helados El Polo.</p>
+                </div>
+                <div class="col-md-4 text-right">
+                    <h6>Redes</h6>
+                    <a href="#" class="text-danger">Facebook</a> | 
+                    <a href="#" class="text-danger">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+    
+    <script>
+        $(document).ready(function(){
+            $('[data-toggle="tooltip"]').tooltip();
+            
+            $('#carouselPromociones').carousel({
+                interval: 2500
+            });
+        });
+    </script>
+</body>
+</html>

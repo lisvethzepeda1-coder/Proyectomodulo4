@@ -1,0 +1,14 @@
+.helado-tarjeta {
+    background-color: #fff5f5;
+    border: 1px solid #f8d7da;
+    border-radius: 4px;
+}
+
+.helado-tarjeta:hover {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+}
+
+body {
+    padding-top: 56px;
+}
